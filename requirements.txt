@@ -1,0 +1,5 @@
+# requirements.txt
+# This project uses only Python's built-in modules:
+# - tkinter (for GUI)
+# - sqlite3 (for database)
+# No external packages required!
